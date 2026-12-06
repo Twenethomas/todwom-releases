@@ -1,8 +1,1 @@
-{
-  "android": {
-    "versionCode": 3,
-    "versionName": "1.1.0",
-    "url": "https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot5/app-release-pilot5.apk",
-    "notes": "Pilot 5: push notifications scaffolding, favourites persistence, APK update checker."
-  }
-}
+{"android":{"versionCode":6,"versionName":"1.1.0-pilot6","url":"https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot6/app-release-pilot6.apk","notes":"Pilot 6: push token registration fixes."}}

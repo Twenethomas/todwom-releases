@@ -1,0 +1,27 @@
+name: Daily hymn push
+
+on:
+  schedule:
+    # 06:00 UTC = 06:00 in Ghana (GMT, no daylight saving).
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: daily-hymn
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the daily hymn
+        env:
+          API_URL: https://api-production-0db26276.up.railway.app
+          PUSH_SCHEDULER_SECRET: ${{ secrets.PUSH_SCHEDULER_SECRET }}
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --retry 3 --retry-delay 10 --retry-all-errors --max-time 90 \
+            -X POST "$API_URL/v1/push/daily" \
+            -H "Content-Type: application/json" \
+            -H "X-Scheduler-Secret: $PUSH_SCHEDULER_SECRET" \
+            -d '{}'

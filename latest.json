@@ -1,1 +1,1 @@
-{"android":{"versionCode":6,"versionName":"1.1.0-pilot6","url":"https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot6/app-release-pilot6.apk","notes":"Pilot 6: push token registration fixes."}}
+{"android":{"versionCode":7,"versionName":"1.1.0-pilot7","url":"https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot7/app-release-pilot7.apk","notes":"Pilot 7: push registration now sends X-Install-Id; notifications permission message improved."}}

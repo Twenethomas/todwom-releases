@@ -1,13 +1,12 @@
 ﻿{
   "android": {
-    "versionCode": 19,
-    "versionName": "1.1.0-pilot19",
-    "url": "https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot19/app-release-pilot19.apk",
-    "notes": "Pilot 19: card art is bundled in the app for an instant card, and the card can play the hymn.",
+    "versionCode": 20,
+    "versionName": "1.1.0-pilot20",
+    "url": "https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot20/app-release-pilot20.apk",
+    "notes": "Pilot 20: new splash screen with brand emblem and credits.",
     "highlights": [
-      "The paper-toned card art is bundled in the app, so it appears instantly even with a weak connection.",
-      "Tap play on a daily hymn card to start that hymn right away.",
-      "The in-app update flow shows download progress and is more reliable."
+      "Updated splash screen with brand emblem and credits.",
+      "Minor splash/loading polish."
     ]
   }
 }

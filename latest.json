@@ -1,12 +1,13 @@
 ﻿{
   "android": {
-    "versionCode": 20,
-    "versionName": "1.1.0-pilot20",
-    "url": "https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot20/app-release-pilot20.apk",
-    "notes": "Pilot 20: new splash screen with brand emblem and credits.",
+    "versionCode": 21,
+    "versionName": "1.1.0-pilot21",
+    "url": "https://github.com/Twenethomas/todwom-releases/releases/download/v1.1.0-pilot21/app-release-pilot21.apk",
+    "notes": "Pilot 21: reliable update-check feedback and overlay permission in onboarding.",
     "highlights": [
-      "Updated splash screen with brand emblem and credits.",
-      "Minor splash/loading polish."
+      "Manual update checks now show the server and installed build numbers.",
+      "Onboarding now offers the morning hymn card overlay permission.",
+      "Fixes update-check feedback when a background check is already running."
     ]
   }
 }
